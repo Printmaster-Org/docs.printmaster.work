@@ -5,7 +5,7 @@ RUN npm ci --ignore-scripts
 COPY scripts/vendor-api.mjs ./scripts/vendor-api.mjs
 RUN node scripts/vendor-api.mjs
 
-FROM alpine:3.24 AS build
+FROM alpine:3.25 AS build
 ARG HUGO_VERSION=0.150.1
 ARG BASE_URL=https://docs.printmaster.work/
 RUN apk add --no-cache ca-certificates wget \
